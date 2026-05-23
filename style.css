@@ -1,0 +1,79 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+}
+
+.glass-card {
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    width: 350px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 18px;
+    cursor: pointer;
+}
+
+.loading-btn {
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.loading-btn.loading {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.loading-btn.loading::after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    border: 3px solid #fff;
+    border-top: 3px solid transparent;
+    border-radius: 50%;
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+body {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+body {
+    cursor: url('https://cur.cursors-4u.net/cursors/cur-2/cur116.cur'), auto;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 10px #00f;
+}
+
+a {
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ffd700;
+}
